@@ -1,0 +1,9 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    { "name": "DEV", "request": "launch", "type": "dart", "program": "lib/main_dev.dart" },
+    { "name": "QA", "request": "launch", "type": "dart", "program": "lib/main_qa.dart" },
+    { "name": "PROD", "request": "launch", "type": "dart", "program": "lib/main_prod.dart", "flutterMode": "release" },
+    { "name": "OFFLINE", "request": "launch", "type": "dart", "program": "lib/main_offline.dart" }
+  ]
+}

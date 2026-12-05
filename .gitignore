@@ -1,0 +1,6 @@
+# macOS
+.DS_Store
+# IDE
+.idea/
+*.iml
+# Each starter project has its own .gitignore for Flutter build output.
