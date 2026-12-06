@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8b95a5"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1000" height="440" rx="16" fill="#f8fafc" stroke="#e2e8f0"/>
+
+  <!-- Repo root -->
+  <rect x="340" y="24" width="320" height="58" rx="12" fill="#0f172a"/>
+  <text x="500" y="49" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">flutter_project_setup_guide/</text>
+  <text x="500" y="70" text-anchor="middle" font-size="13" fill="#cbd5e1">clone once · pick one folder · run it</text>
+
+  <!-- connectors -->
+  <path d="M500 82 V104 H125 V128" fill="none" stroke="#8b95a5" stroke-width="2" marker-end="url(#arr)"/>
+  <path d="M500 104 H375 V128" fill="none" stroke="#8b95a5" stroke-width="2" marker-end="url(#arr)"/>
+  <path d="M500 104 H625 V128" fill="none" stroke="#8b95a5" stroke-width="2" marker-end="url(#arr)"/>
+  <path d="M500 104 H875 V128" fill="none" stroke="#8b95a5" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Riverpod -->
+  <g>
+    <rect x="20" y="132" width="210" height="196" rx="12" fill="#ffffff" stroke="#0ea5e9" stroke-width="2"/>
+    <rect x="20" y="132" width="210" height="46" rx="12" fill="#0ea5e9"/>
+    <rect x="20" y="160" width="210" height="18" fill="#0ea5e9"/>
+    <text x="125" y="162" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">riverpod_starter/</text>
+    <text x="38" y="204" font-size="12" font-weight="700" fill="#64748b">STATE</text>
+    <text x="38" y="222" font-size="14" fill="#0f172a">flutter_riverpod 3</text>
+    <text x="38" y="248" font-size="12" font-weight="700" fill="#64748b">DI</text>
+    <text x="38" y="266" font-size="14" fill="#0f172a">Riverpod providers</text>
+    <text x="38" y="292" font-size="12" font-weight="700" fill="#64748b">ROUTING</text>
+    <text x="38" y="310" font-size="14" fill="#0f172a">go_router</text>
+  </g>
+
+  <!-- BLoC -->
+  <g>
+    <rect x="270" y="132" width="210" height="196" rx="12" fill="#ffffff" stroke="#14b8a6" stroke-width="2"/>
+    <rect x="270" y="132" width="210" height="46" rx="12" fill="#14b8a6"/>
+    <rect x="270" y="160" width="210" height="18" fill="#14b8a6"/>
+    <text x="375" y="162" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">bloc_starter/</text>
+    <text x="288" y="204" font-size="12" font-weight="700" fill="#64748b">STATE</text>
+    <text x="288" y="222" font-size="14" fill="#0f172a">flutter_bloc 9 (Bloc + Cubit)</text>
+    <text x="288" y="248" font-size="12" font-weight="700" fill="#64748b">DI</text>
+    <text x="288" y="266" font-size="14" fill="#0f172a">get_it</text>
+    <text x="288" y="292" font-size="12" font-weight="700" fill="#64748b">ROUTING</text>
+    <text x="288" y="310" font-size="14" fill="#0f172a">go_router</text>
+  </g>
+
+  <!-- GetX -->
+  <g>
+    <rect x="520" y="132" width="210" height="196" rx="12" fill="#ffffff" stroke="#8b5cf6" stroke-width="2"/>
+    <rect x="520" y="132" width="210" height="46" rx="12" fill="#8b5cf6"/>
+    <rect x="520" y="160" width="210" height="18" fill="#8b5cf6"/>
+    <text x="625" y="162" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">getx_starter/</text>
+    <text x="538" y="204" font-size="12" font-weight="700" fill="#64748b">STATE</text>
+    <text x="538" y="222" font-size="14" fill="#0f172a">GetX 4 (GetxController)</text>
+    <text x="538" y="248" font-size="12" font-weight="700" fill="#64748b">DI</text>
+    <text x="538" y="266" font-size="14" fill="#0f172a">GetX bindings</text>
+    <text x="538" y="292" font-size="12" font-weight="700" fill="#64748b">ROUTING</text>
+    <text x="538" y="310" font-size="14" fill="#0f172a">GetX routing (GetPage)</text>
+  </g>
+
+  <!-- MobX -->
+  <g>
+    <rect x="770" y="132" width="210" height="196" rx="12" fill="#ffffff" stroke="#f97316" stroke-width="2"/>
+    <rect x="770" y="132" width="210" height="46" rx="12" fill="#f97316"/>
+    <rect x="770" y="160" width="210" height="18" fill="#f97316"/>
+    <text x="875" y="162" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">mobx_starter/</text>
+    <text x="788" y="204" font-size="12" font-weight="700" fill="#64748b">STATE</text>
+    <text x="788" y="222" font-size="14" fill="#0f172a">MobX 2 + codegen (Store)</text>
+    <text x="788" y="248" font-size="12" font-weight="700" fill="#64748b">DI</text>
+    <text x="788" y="266" font-size="14" fill="#0f172a">get_it</text>
+    <text x="788" y="292" font-size="12" font-weight="700" fill="#64748b">ROUTING</text>
+    <text x="788" y="310" font-size="14" fill="#0f172a">go_router</text>
+  </g>
+
+  <!-- Shared features band -->
+  <rect x="20" y="348" width="960" height="72" rx="12" fill="#e0f2fe" stroke="#7dd3fc"/>
+  <text x="500" y="374" text-anchor="middle" font-size="13" font-weight="700" fill="#0369a1">SAME FEATURES IN EVERY STARTER — NOTHING IS SHARED BETWEEN FOLDERS</text>
+  <text x="500" y="402" text-anchor="middle" font-size="14" fill="#0f172a">Flavors · Theme · Dio · Login flow · Exceptions · Constants · Widgets · Connectivity · Security · Biometrics · Adaptive layouts</text>
+</svg>

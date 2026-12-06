@@ -2,6 +2,8 @@
 
 Four ready-to-run Flutter starter projects — one per state-management approach. **Each folder is a complete, independent project**: clone the repo, pick a folder, and everything (env, theme, Dio, exceptions, widgets, login flow) is already inside it. Nothing is shared between folders.
 
+![Overview: four independent starter projects (Riverpod, BLoC, GetX, MobX) with the same features](docs/images/overview.svg)
+
 | Folder | State management | DI |
 |---|---|---|
 | [`riverpod_starter/`](riverpod_starter/README.md) | flutter_riverpod 3 (`Notifier`, `FutureProvider`) | Riverpod providers |
@@ -26,6 +28,24 @@ flutter run -t lib/main_dev.dart
 ```
 
 Log in with `emilys` / `emilyspass` (tap the demo card). Use `lib/main_offline.dart` to run with mock repositories and no network.
+
+## How it works
+
+### App launch & auth flow
+
+Every flavor's `main_<flavor>.dart` calls the shared `bootstrap.dart`, which loads config and starts the app on the splash screen. From there the router sends the user to the right screen whenever the auth status changes.
+
+![App launch and auth flow: entry points, bootstrap, splash, then root detection, login, lock or home](docs/images/launch-flow.svg)
+
+### Feature architecture & network layer
+
+Views talk to a controller; the controller talks to an abstract repository that is either online (Dio) or offline (dummy data). Only the controller layer changes between the four starters.
+
+![Feature architecture: view, controller, repository, online/offline repos, and the Dio interceptor chain](docs/images/architecture.svg)
+
+### Folder structure
+
+![Folder structure of lib/ and the anatomy of one feature folder](docs/images/folder-structure.svg)
 
 ## What every project includes
 
