@@ -25,6 +25,14 @@ VS Code users: the four flavors are in `.vscode/launch.json`.
 
 **Demo login:** `emilys` / `emilyspass` (tap the card on the login screen). DEV/QA/PROD point to `https://dummyjson.com` by default so the online flow works out of the box; OFFLINE accepts the same account without any network.
 
+## How it works
+
+![App launch and auth flow: entry points, bootstrap, splash, then root detection, login, lock or home](../docs/images/launch-flow.svg)
+
+![Feature architecture: view, controller, repository, online/offline repos, and the Dio interceptor chain](../docs/images/architecture.svg)
+
+In this starter the controller layer is **GetX** — see the next section for its files.
+
 ## GetX-specific files
 
 Dependency wiring: `lib/core/bindings/app_bindings.dart` — `Get.put` registrations plus `loginRepository()` / `homeRepository()` resolvers that check `OfflineModeController`.
@@ -81,6 +89,8 @@ Dialogs, the splash, lock and root-detection screens use `DisplayFeatureSubScree
 
 
 ## Folder structure
+
+![Folder structure of lib/ and the anatomy of one feature folder](../docs/images/folder-structure.svg)
 
 ```
 lib/
